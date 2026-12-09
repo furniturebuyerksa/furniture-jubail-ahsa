@@ -3,278 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="الموسوعة الاقتصادية والفنية الشاملة لتجارة وشراء الأثاث المستعمل والأجهزة الكهربائية والمكيفات وتصفية الشركات والسكراب في الجبيل، الأحساء، الظهران، القطيف، الخبر والدمام.">
-    <title>الدليل الاقتصادي والفني الشامل لتقييم وبيع الأثاث المستعمل والأجهزة وتصفية الشركات في المنطقة الشرقية</title>
+    <meta name="description" content="المرجع الشامل لتقييم وبيع الأثاث المستعمل والأجهزة الكهربائية والمكيفات وتصفية الشركات والسكراب في المنطقة الشرقية بالمملكة العربية السعودية بأعلى الأسعار.">
+    <title>الدليل المتكامل لتقييم وبيع الأثاث والأجهزة المستعملة وتصفية الشركات في المنطقة الشرقية</title>
     <style>
-        :root {
-            --primary: #0f4c5c;
-            --primary-dark: #09313b;
-            --accent: #e36414;
-            --light-bg: #f8fafc;
-            --soft-tint: #eef6f8;
-            --text-dark: #1e293b;
-            --text-body: #334155;
-            --border: #cbd5e1;
-        }
-        * {
-            box-sizing: border-box;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.95;
-            color: var(--text-body);
-            background-color: #f1f5f9;
-            margin: 0;
-            padding: 0;
-        }
-        .top-notice {
-            background-color: var(--primary-dark);
-            color: #ffffff;
-            text-align: center;
-            padding: 12px 20px;
-            font-size: 15px;
-        }
-        .top-notice span {
-            color: #fbbf24;
-            font-weight: bold;
-        }
-        .container {
-            max-width: 1000px;
-            margin: 35px auto;
-            background: #ffffff;
-            border-radius: 14px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-            overflow: hidden;
-            border: 1px solid #e2e8f0;
-        }
-        .header-hero {
-            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
-            color: #ffffff;
-            padding: 55px 45px;
-            border-bottom: 6px solid var(--accent);
-        }
-        .header-hero .pill {
-            display: inline-block;
-            background-color: var(--accent);
-            color: #ffffff;
-            padding: 6px 18px;
-            border-radius: 50px;
-            font-size: 13.5px;
-            font-weight: 700;
-            margin-bottom: 18px;
-        }
-        .header-hero h1 {
-            margin: 0 0 20px 0;
-            font-size: 32px;
-            line-height: 1.45;
-            font-weight: 800;
-        }
-        .header-hero p {
-            margin: 0;
-            font-size: 17.5px;
-            color: #e0f2fe;
-            line-height: 1.8;
-        }
-        .main-content {
-            padding: 50px 45px;
-        }
-        .intro-highlight {
-            background-color: var(--soft-tint);
-            border-right: 5px solid var(--primary);
-            padding: 25px 30px;
-            border-radius: 8px;
-            margin-bottom: 40px;
-        }
-        .intro-highlight h4 {
-            margin: 0 0 10px 0;
-            color: var(--primary-dark);
-            font-size: 19px;
-        }
-        .intro-highlight p {
-            margin: 0;
-            font-size: 16px;
-            color: var(--primary-dark);
-        }
-        h2 {
-            color: var(--primary-dark);
-            font-size: 25px;
-            margin-top: 48px;
-            margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid #e2e8f0;
-        }
-        h3 {
-            color: var(--primary);
-            font-size: 20.5px;
-            margin-top: 30px;
-            margin-bottom: 14px;
-        }
-        p {
-            margin-bottom: 20px;
-            font-size: 17px;
-            text-align: justify;
-        }
-        ul, ol {
-            margin-bottom: 26px;
-            padding-right: 28px;
-        }
-        li {
-            margin-bottom: 14px;
-            font-size: 17px;
-        }
-        a {
-            color: var(--accent);
-            text-decoration: none;
-            font-weight: 700;
-            border-bottom: 2px solid #fed7aa;
-            transition: all 0.2s ease;
-        }
-        a:hover {
-            color: var(--primary-dark);
-            border-bottom-color: var(--primary-dark);
-        }
-        .cards-row {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 22px;
-            margin: 35px 0;
-        }
-        .info-card {
-            background-color: var(--light-bg);
-            border: 1px solid #e2e8f0;
-            border-top: 4px solid var(--primary);
-            border-radius: 10px;
-            padding: 24px;
-        }
-        .info-card h4 {
-            margin: 0 0 12px 0;
-            color: var(--primary-dark);
-            font-size: 18.5px;
-        }
-        .info-card p {
-            margin: 0;
-            font-size: 15.5px;
-            line-height: 1.75;
-            text-align: right;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 35px 0;
-            font-size: 16px;
-        }
-        table th, table td {
-            border: 1px solid var(--border);
-            padding: 16px;
-            text-align: right;
-        }
-        table th {
-            background-color: var(--primary);
-            color: #ffffff;
-            font-weight: 700;
-        }
-        table tr:nth-child(even) {
-            background-color: #f8fafc;
-        }
-        .tip-box {
-            background-color: #fff7ed;
-            border: 1px solid #ffedd5;
-            border-right: 5px solid var(--accent);
-            border-radius: 8px;
-            padding: 26px 30px;
-            margin: 35px 0;
-        }
-        .tip-box h3 {
-            margin-top: 0;
-            color: #9a3412;
-        }
-        .faq-block {
-            border: 1px solid #e2e8f0;
-            border-radius: 8px;
-            padding: 22px 26px;
-            margin-bottom: 18px;
-            background-color: #ffffff;
-        }
-        .faq-block h4 {
-            margin: 0 0 10px 0;
-            color: var(--primary-dark);
-            font-size: 18px;
-        }
-        .faq-block p {
-            margin: 0;
-            font-size: 16px;
-        }
-        .cta-section {
-            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
-            color: #ffffff;
-            padding: 40px;
-            border-radius: 12px;
-            margin-top: 50px;
-            text-align: center;
-        }
-        .cta-section h3 {
-            color: #ffffff;
-            margin-top: 0;
-            font-size: 25px;
-        }
-        .cta-section p {
-            color: #e0f2fe;
-            text-align: center;
-            max-width: 760px;
-            margin: 0 auto 22px auto;
-        }
-        .cta-section a {
-            color: #fbbf24;
-            border-bottom-color: #fbbf24;
-        }
-        .cta-number {
-            display: inline-block;
-            background-color: var(--accent);
-            color: #ffffff;
-            font-size: 22px;
-            font-weight: 800;
-            padding: 12px 32px;
-            border-radius: 50px;
-            margin-top: 10px;
-        }
-        footer {
-            background-color: #0f172a;
-            color: #94a3b8;
-            text-align: center;
-            padding: 26px 20px;
-            font-size: 14.5px;
-        }
-        @media (max-width: 650px) {
-            .header-hero, .main-content {
-                padding: 30px 20px;
-            }
-            .header-hero h1 {
-                font-size: 24px;
-            }
-        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.9; color: #1e293b; background-color: #f1f5f9; margin: 0; padding: 0; }
+        .top-header { background-color: #0f172a; color: #f8fafc; text-align: center; padding: 12px 15px; font-size: 15px; }
+        .top-header strong { color: #fbbf24; }
+        .page-container { max-width: 1000px; margin: 30px auto; background: #ffffff; border-radius: 12px; box-shadow: 0 8px 25px rgba(0,0,0,0.06); overflow: hidden; }
+        .hero-box { background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%); color: #ffffff; padding: 50px 40px; border-bottom: 5px solid #f59e0b; }
+        .hero-box h1 { margin: 0 0 16px 0; font-size: 30px; line-height: 1.45; }
+        .hero-box p { margin: 0; font-size: 17px; color: #dbeafe; }
+        .article-body { padding: 45px 40px; }
+        h2 { color: #1e3a8a; font-size: 24px; margin-top: 42px; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid #e2e8f0; }
+        h3 { color: #1d4ed8; font-size: 20px; margin-top: 28px; margin-bottom: 12px; }
+        p { margin-bottom: 18px; font-size: 16.5px; text-align: justify; }
+        ul, ol { margin-bottom: 24px; padding-right: 26px; }
+        li { margin-bottom: 12px; font-size: 16.5px; }
+        a { color: #b45309; text-decoration: none; font-weight: 700; border-bottom: 2px solid #fde68a; }
+        a:hover { color: #1e3a8a; border-bottom-color: #1e3a8a; }
+        table { width: 100%; border-collapse: collapse; margin: 30px 0; font-size: 15.5px; }
+        table th, table td { border: 1px solid #cbd5e1; padding: 14px; text-align: right; }
+        table th { background-color: #1e3a8a; color: #ffffff; }
+        table tr:nth-child(even) { background-color: #f8fafc; }
+        .note-panel { background-color: #eff6ff; border-right: 5px solid #1d4ed8; padding: 22px 26px; border-radius: 8px; margin: 30px 0; }
+        .cta-box { background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%); color: #ffffff; padding: 38px; border-radius: 12px; margin-top: 45px; text-align: center; }
+        .cta-box h3 { color: #ffffff; margin-top: 0; font-size: 24px; }
+        .cta-box p { color: #e0e7ff; text-align: center; max-width: 750px; margin: 0 auto 20px auto; }
+        .cta-box a { color: #fbbf24; border-bottom-color: #fbbf24; }
+        .call-badge { display: inline-block; background-color: #f59e0b; color: #0f172a; font-size: 22px; font-weight: 800; padding: 12px 32px; border-radius: 50px; }
+        footer { background-color: #0f172a; color: #94a3b8; text-align: center; padding: 22px; font-size: 14px; }
     </style>
 </head>
 <body>
 
-<div class="top-notice">
-    المرجع الشامل لخدمات الأثاث والأجهزة المستعملة في المنطقة الشرقية &bull; للتقييم الفوري والمجاني: <span>0544109748</span>
+<div class="top-header">
+    خدمة شراء الأثاث المستعمل والأجهزة بالمنطقة الشرقية &bull; تقييم مجاني ودفع فوري: <strong>0544109748</strong>
 </div>
 
-<div class="container">
-    <header class="header-hero">
-        <span class="pill">الدليل الموسوعي الشامل &bull; إصدار 2026</span>
-        <h1>الدليل الاقتصادي والفني الشامل لتقييم وبيع الأثاث المستعمل والأجهزة وتصفية الشركات في المنطقة الشرقية</h1>
-        <p>دراسة تفصيلية حول آليات تسعير الأثاث المنزلي والمكتبي، ومعايير فحص المكيفات والأجهزة الكهربائية، وإجراءات تصفية الفنادق والمطاعم والمستودعات، وبيع السكراب في الجبيل، الأحساء، الظهران، القطيف، الخبر والدمام بأعلى قيمة سوقية.</p>
+<div class="page-container">
+    <header class="hero-box">
+        <h1>الدليل المتكامل لتقييم وبيع الأثاث والأجهزة المستعملة وتصفية الشركات في المنطقة الشرقية</h1>
+        <p>مرجع عملي واقتصادي شامل يشرح آليات تسعير الأثاث المنزلي والمكتبي، ومعايير فحص المكيفات والمطابخ، وتصفية الفنادق والمستودعات، وتجارة السكراب في الدمام، الخبر، الظهران، القطيف، الجبيل والأحساء.</p>
     </header>
 
-    <div class="main-content">
-        <div class="intro-highlight">
-            <h4>نظرة عامة على سوق إعادة تدوير الأثاث في المنطقة الشرقية</h4>
-            <p>يمثل سوق الأثاث والأجهزة المستعملة في المنطقة الشرقية بالمملكة العربية السعودية قطاعاً حيوياً يخدم آلاف الأسر والمؤسسات سنوياً، حيث يوفر حلولاً اقتصادية ذكية لتجديد المنازل والمكاتب واسترداد السيولة النقدية من المقتنيات القديمة دون تحمل أعباء الفك أو النقل أو التخزين.</p>
-        </div>
+    <div class="article-body">
+        <h2>مقدمة حول أهمية الإدارة الذكية للأثاث والأجهزة المستعملة</h2>
+        <p>تشهد مدن المنطقة الشرقية في المملكة العربية السعودية نمواً عمرانياً واقتصادياً متسارعاً يجعل من تجديد المنازل والمكاتب أو الانتقال بين الأحياء والمدن جزءاً طبيعياً من حياة الأسر والشركات. فمن التوسع السكني الكبير في الدمام والخبر والظهران، إلى النشاط الصناعي والهندسي المتواصل في الجبيل، وصولاً إلى الكثافة السكانية والعمرانية في محافظتي الأحساء والقطيف، تتجدد الحاجة باستمرار للتعامل مع الأثاث والأجهزة الكهربائية القديمة بطريقة منظمة ومربحة تحفظ قيمة المقتنيات وتوفر الوقت والجهد.</p>
 
-        <p>تشهد مدن المنطقة الشرقية في المملكة العربية السعودية حراكاً عمرانياً وسكانياً واقتصادياً متواصلاً يعكس حجم التنمية الشاملة التي تشهدها المنطقة. فمن المدن الصناعية الكبرى في الجبيل ورأس الخير، مروراً بالعاصمة الإدارية والتجارية في الدمام والخبر والظهران، ووصولاً إلى الواحات السكنية والزراعية الممتدة في الأحساء والقطيف، تتجدد احتياجات السكان والشركات بشكل مستمر. ومع كل عملية انتقال إلى منزل جديد، أو تجديد لديكور الفيلا، أو انتهاء لعقود الشركات والموظفين، تبرز مسألة التعامل مع الأثاث والأجهزة الكهربائية القائمة كأولوية تتطلب تخطيطاً دقيقاً واختياراً موفقاً للجهة التي تتولى عملية الشراء والنقل.</p>
+        <p>إن التوجه الحديث في التعامل مع الأثاث المستعمل يقوم على مبدأ تعظيم العائد المادي وتقليل الهدر؛ فبدلاً من ترك الأثاث في المستودعات ليتعرض للتلف أو عرضه بشكل عشوائي عبر منصات الإعلانات الفردية التي تستنزف الوقت دون نتائج مضمونة، يفضل أصحاب المنازل والمنشآت التعامل المباشر مع الشركات المتخصصة. وتُعد <a href="https://furniturebuyerksa.com" target="_blank">Furniture Buyer KSA</a> من أبرز الجهات الرائدة في هذا القطاع بالمنطقة الشرقية، حيث توفر تقييماً فنياً عادلاً، ودفعاً نقدياً فورياً، وخدمات فك ونقل مجانية بالكامل تغطي كافة المدن والأحياء.</p>
 
-        <p>في السنوات الأخيرة، تغير مفهوم بيع الأثاث المستعمل جذرياً؛ فلم يعد مجرد محاولة للتخلص من أغراض قديمة بأي ثمن، بل أصبح عملية اقتصادية منظمة تهدف إلى استرداد أكبر نسبة ممكنة من القيمة الشرائية للأثاث والأجهزة لتمويل المشتريات الحديثة. ولتحقيق هذه الغاية دون التعرض لاستغلال الوسطاء أو إهدار الوقت في الإعلانات الفردية غير المضمونة، يعتمد السكان على المؤسسات الاحترافية المعتمدة، وفي مقدمتها <a href="https://furniturebuyerksa.com" target="_blank">Furniture Buyer KSA</a> التي رسخت معايير الجودة والشفافية في تقييم وشراء الأثاث المستعمل بكافة مدن ومحافظات المنطقة الشرقية.</p>
+        <h2>الفصل الأول: لماذا تتفوق الشركات المتخصصة على البيع الفردي التقليدي؟</h2>
+        <p>عند مقارنة تجربة بيع الأثاث عبر الشركات المتخصصة بتجربة البيع الفردي عبر التطبيقات والمنصات المبوبة، تظهر فوارق جوهرية تؤثر بشكل مباشر على راحة البائع وصافي المبلغ الذي يحصل عليه:</p>
 
-        <h2>أولاً: الاقتصاد الدائري وأهمية التعامل مع الشركات المتخصصة في الشراء</h2>
+        <ul>
+            <li><strong>سرعة الإنجاز في زيارة واحدة:</strong> إتمام المعاينة، والاتفاق على السعر، والدفع النقدي، وفك ونقل كافة القطع في نفس اليوم دون الحاجة للانتظار أسابيع طويلة.</li>
+            <li><strong>إعفاء البائع من تكاليف الفك والنقل:</strong> توفير نجارين محترفين وفنيي تكييف وعمالة مدربة مع شاحنات مغلقة مجاناً بالكامل، بينما يتحمل البائع هذه التكاليف في البيع الفردي.</li>
+            <li><strong>الحفاظ على خصوصية المنزل:</strong> تجنب دخول عشرات الغرباء إلى المنزل للمعاينة، والاكتفاء بزيارة مندوب رسمي معتمد في الموعد المناسب للأسرة.</li>
+            <li><strong>شراء محتويات العقار بالكامل دفعة واحدة:</strong> القدرة على شراء كامل أثاث الفيلا أو الشقة أو المكتب في صفقة واحدة بدلاً من البيع المجزأ الذي يسبب الفوضى داخل المنزل.</li>
+            <li><strong>الأمان المالي والدفع الفوري:</strong> استلام كامل المبلغ نقداً (كاش) في موقعك قبل تحريك أي قطعة من مكانها.</li>
+        </ul>
+
+        <h2>الفصل الثاني: التغطية الميدانية لمدن ومحافظات المنطقة الشرقية</h2>
+        <p>تتطلب المساحة الجغرافية الواسعة للمنطقة الشرقية وجود فرق عمل موزعة في كل مدينة لضمان سرعة الاستجابة وتقديم أفضل الأسعار وفق طبيعة السوق المحلي في كل محافظة:</p>
+
+        <h3>1. حاضرة الدمام والخبر</h3>
+        <p>بصفتهما المركز التجاري والإداري الأبرز في المنطقة، تشهد أحياء الدمام (الفيصلية، الشاطئ، الروضة، النزهة، المزروعية، المنار، الكورنيش) وأحياء الخبر (الراكة، العزيزية، الثقبة، الخزامى، الجسر، الروابي) حركة انتقال وتجديد مستمرة. وتغطي خدمات <a href="https://furniturebuyerksa.com" target="_blank">شراء اثاث مستعمل بالدمام</a> والخبر كافة هذه الأحياء بسرعة قياسية تشمل المنازل والشقق والمكاتب الإدارية.</p>
+
+        <h3>2. مدينة الجبيل الصناعية والجبيل البلد</h3>
+        <p>نظراً لطبيعة العمل الصناعي والهندسي في الجبيل، تكثر حركة تنقل المهندسين والعائلات وانتهاء عقود السكن في أحياء الفناتير، الحويلات، الدفي، جلمودة، ومردومة، بالإضافة إلى الجبيل البلد. وتوفر الفرق الميدانية حلولاً سريعة لتصفية كامل محتويات الفلل والشقق المفروشة في زيارة واحدة وبأعلى قيمة سوقية.</p>
+
+        <h3>3. محافظة الأحساء (الهفوف، المبرز، والمدن والقرى التابعة)</h3>
+        <p>تصل خدمات المعاينة والنقل إلى كافة أحياء الهفوف والمبرز والعيون والعمران والسلمانية والمهندسين والقرى المحيطة بها، لشراء المجالس العربية الفاخرة، وغرف النوم الكبيرة، والمطابخ، والأجهزة الكهربائية بأسعار تنافسية تعكس القيمة الفعلية لكل قطعة.</p>
+
+        <h3>4. محافظة القطيف وضواحيها ومدينة الظهران</h3>
+        <p>تشمل التغطية كافة مدن وبلدات القطيف (تاروت، سيهات، صفوى، العوامية، القديح، الجارودية، وعنك) وكذلك أحياء الظهران الحديثة (الدوحة، الدانة، القصور، الجامعة، وتلال الظهران)، مع توفير عمالة متخصصة لفك ونقل الأثاث الثقيل والمكيفات بكل عناية.</p>
+
+        <h2>الفصل الثالث: المعايير الفنية لتقييم الأثاث الخشبي والمطابخ والمفروشات</h2>
+        <p>يعتمد خبراء التقييم على معايير فنية دقيقة لتحديد السعر العادل لكل قطعة أثاث، وأهمها:</p>
+
+        <ol>
+            <li><strong>نوع الخشب وجودة التصنيع:</strong> الأثاث المصنوع من الأخشاب الطبيعية الصلبة (مثل الزان، السنديان، الجوز، والماهوجني) يحتفظ بقيمة سوقية مرتفعة مقارنة بالأخشاب المضغوطة (MDF)، نظراً لمتانته وقابليته للتجديد.</li>
+            <li><strong>العلامة التجارية والموديل:</strong> القطع التابعة لعلامات تجارية معروفة في السوق السعودي (مثل إيكيا، هوم سنتر، المطلق، الرقيب، ميداس، وآشلي) تحظى بطلب مرتفع وتُقيّم بأسعار مجزية.</li>
+            <li><strong>حالة التنجيد والأقمشة في الكنب والمجالس:</strong> سلامة الإسفنج الداخلي وعدم هبوطه، وخلو الأقمشة أو الجلود من التمزق أو البقع العميقة يرفع من السعر النهائي للطقم.</li>
+            <li><strong>المطابخ الجاهزة والتفصيل:</strong> يتم تقييم المطابخ بناءً على نوع الهيكل (ألمنيوم، كلادينج، صاج، أو خشب)، وسلامة الرخام أو الجرانيت، وحالة المفصلات الهيدروليكية والأدراج.</li>
+        </ol>
+
+        <h2>الفصل الرابع: دليل فحص وتسعير المكيفات والأجهزة الكهربائية</h2>
+        <p>تُمثل الأجهزة الكهربائية جزءاً أساسياً من قيمة محتويات المنزل، وتخضع لعملية فحص فنية واضحة وفق الجدول التالي:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>فئة الجهاز الكهربائي</th>
+                    <th>الأنواع المشمولة بالشراء</th>
+                    <th>معايير التقييم وتحديد السعر</th>
+                    <th>الحالة المقبولة</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>مكيفات الهواء</strong></td>
+                    <td>مكيفات سبليت، شباك، دولابي، كاسيت، ومكيفات مركزية</td>
+                    <td>القدرة التبريدية (18، 24، 30، 36 ألف وحدة)، كفاءة الكمبروسر، ونوع العلامة التجارية (جري، إل جي، سامسونج، كارير، فوجي)</td>
+                    <td>تعمل بكفاءة، تحتاج صيانة، أو تالفة (سكراب)</td>
+                </tr>
+                <tr>
+                    <td><strong>الثلاجات والفريزرات</strong></td>
+                    <td>ثلاجات باب واحد وبابين، ثلاجات دولابي، فريزرات أفقية ورأسية</td>
+                    <td>كفاءة التبريد والتجميد، سلامة دائرة الفريون، نظافة الهيكل من الصدأ، وتوفر الأرفف والأدراج</td>
